@@ -1,0 +1,92 @@
+
+
+:root {
+  --bg: #1b1420;
+  --panel: #241a2b;
+  --card: #2d2035;
+  --border: #40324a;
+}
+
+body {
+  background-color: var(--bg);
+  color: #f4ece9;
+}
+
+.app-header {
+  background: linear-gradient(180deg, var(--panel), var(--bg));
+  border-bottom: 1px solid var(--border);
+}
+
+.bg-panel {
+  background-color: var(--panel) !important;
+  border-color: var(--border) !important;
+}
+
+.drink-card {
+  background-color: var(--card);
+  border-color: var(--border);
+  height: 100%;
+}
+
+.drink-card img {
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+}
+
+.drink-card .card-title {
+  font-size: 1.05rem;
+}
+
+.drink-card .badge-category {
+  font-size: 0.7rem;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+}
+
+.drink-card .card-text.instructions {
+  font-size: 0.85rem;
+  color: #b9aab8;
+}
+
+#groupList .list-group-item {
+  background-color: var(--card);
+  border-color: var(--border);
+  color: #f4ece9;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+#groupList .badge-number {
+  color: #ffb545;
+  font-weight: 700;
+  margin-right: 6px;
+}
+
+#detailsModal .modal-content {
+  border: 1px solid var(--border);
+}
+
+#detailsModal img {
+  width: 100%;
+  border-radius: 10px;
+  margin-bottom: 12px;
+}
+
+#detailsModal dt {
+  color: #ffb545;
+  font-weight: 600;
+  font-size: 0.85rem;
+}
+
+#detailsModal dd {
+  font-size: 0.9rem;
+}
+
+.not-found-box {
+  border: 1px dashed var(--border);
+  border-radius: 12px;
+  padding: 50px 10px;
+  text-align: center;
+  color: #b9aab8;
+}
